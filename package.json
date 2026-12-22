@@ -1,0 +1,43 @@
+{
+  "name": "web3-token-starter-kit",
+  "version": "1.0.0",
+  "description": "Minimal ERC-20 pilot with a crypto-agile (post-quantum-ready) signature verification demo. Hardhat 3, OpenZeppelin 5, viem.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test",
+    "deploy:local": "hardhat ignition deploy ignition/modules/StarterToken.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.11",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@types/node": "^26.6.12",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.25.0",
+    "typescript": "^7.1.2",
+    "viem": "^2.58.14"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  },
+  "keywords": [
+    "web3",
+    "erc20",
+    "token",
+    "starter-kit",
+    "hardhat",
+    "openzeppelin",
+    "viem",
+    "solidity",
+    "post-quantum",
+    "crypto-agility",
+    "eip-712"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blockchainappfactory/web3-token-starter-kit"
+  },
+  "homepage": "https://www.blockchainappfactory.com",
+  "author": "Blockchain App Factory"
+}
